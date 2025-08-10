@@ -15,6 +15,16 @@ Steps:
 
 **You do not need a copy of Minecraft to play! BlockAssist includes a free version.**
 
+## 🚀 Quick Start
+
+**New to BlockAssist? Start here:**
+
+- **⚡ One-page guide:** [QUICK_START.md](QUICK_START.md) - Get running in minutes
+- **📖 Easy installation:** [EASY_INSTALL_GUIDE.md](EASY_INSTALL_GUIDE.md) - Step-by-step instructions
+- **🤖 Auto-installer:** Run `./install.sh` after cloning for automated setup
+
+**Or follow the detailed instructions below:**
+
 ## Installation (macOS)
 
 *You only need to run these once per computer.*
